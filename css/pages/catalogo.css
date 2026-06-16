@@ -58,13 +58,25 @@
   align-items: center;
   gap: var(--space-4);
   margin-bottom: var(--space-8);
-  padding-bottom: var(--space-4);
-  border-bottom: 2px solid var(--color-beige-dark);
+  padding: var(--space-6) var(--space-8);
+  background: linear-gradient(135deg, var(--color-denim) 0%, #2A3750 100%);
+  border-radius: var(--radius-xl);
+  color: var(--color-beige);
+}
+
+.category-header .section-label {
+  color: var(--color-terracota);
 }
 
 .category-header h2 {
-  font-size: var(--text-2xl);
-  font-weight: 700;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 800;
+  color: var(--color-beige);
+  letter-spacing: -0.01em;
+}
+
+.category-header p {
+  color: rgba(240, 234, 214, 0.75);
 }
 
 .category-header-img {
@@ -77,9 +89,8 @@
 
 .subcategory-tabs {
   display: flex;
-  gap: var(--space-2);
+  gap: var(--space-3);
   margin-bottom: var(--space-8);
-  border-bottom: 2px solid var(--color-beige-dark);
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
@@ -88,26 +99,29 @@
 .subcategory-tabs::-webkit-scrollbar { display: none; }
 
 .subcategory-tab {
-  padding: var(--space-3) var(--space-5);
-  font-size: var(--text-sm);
-  font-weight: 600;
+  padding: var(--space-3) var(--space-6);
+  font-size: var(--text-base);
+  font-weight: 700;
   color: var(--color-text-light);
   cursor: pointer;
-  border-bottom: 3px solid transparent;
   white-space: nowrap;
   transition: all var(--transition-base);
-  background: none;
-  border-top: none;
-  border-left: none;
-  border-right: none;
-  margin-bottom: -2px;
+  background: var(--color-white);
+  border: 2px solid var(--color-beige-dark);
+  border-radius: var(--radius-full);
+  letter-spacing: 0.01em;
 }
 
-.subcategory-tab:hover { color: var(--color-text); }
+.subcategory-tab:hover {
+  border-color: var(--color-sage);
+  color: var(--color-sage-dark);
+}
 
 .subcategory-tab.active {
-  color: var(--color-terracota);
-  border-bottom-color: var(--color-terracota);
+  background: var(--color-terracota);
+  border-color: var(--color-terracota);
+  color: var(--color-white);
+  box-shadow: 0 4px 12px rgba(201, 123, 74, 0.35);
 }
 
 .product-grid-section {
