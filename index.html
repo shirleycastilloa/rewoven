@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rewoven Bags — Moda Circular Costarricense</title>
+  <meta name="description" content="Rewoven Bags transforma ropa en desuso en bolsos y accesorios únicos. Moda circular hecha a mano en Costa Rica. Tu estilo también puede cuidar el planeta.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Rewoven Bags — Moda que transforma">
+  <meta property="og:description" content="Bolsos y accesorios únicos hechos de ropa reutilizada. Hecho a mano en Costa Rica 🌿">
+  <meta property="og:image" content="assets/img/hero1.jpeg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rewoven Bags — Moda Circular">
+  <meta name="twitter:description" content="Tu estilo también puede cuidar el planeta.">
+  <meta name="twitter:image" content="assets/img/hero1.jpeg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/index.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" role="navigation" aria-label="Navegación principal">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="Rewoven Bags – Inicio">
+      <span class="nav__logo-text">Re<span>WOVEN</span></span>
+    </a>
+    <ul class="nav__links" role="list">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li><a href="catalogo.html" class="nav__link">Catálogo</a></li>
+      <li><a href="historia.html" class="nav__link">Nuestra historia</a></li>
+      <li><a href="contacto.html" class="nav__link">Contacto</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a href="catalogo.html" class="nav__cart-btn" data-open-cart aria-label="Carrito de compras">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="nav__cart-count hidden">0</span>
+      </a>
+      <a href="catalogo.html" class="btn btn--primary btn--sm">Ver catálogo</a>
+    </div>
+    <button class="nav__hamburger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="nav__mobile" role="dialog" aria-label="Menú móvil">
+  <a href="index.html" class="nav__mobile-link">Inicio</a>
+  <a href="catalogo.html" class="nav__mobile-link">Catálogo</a>
+  <a href="historia.html" class="nav__mobile-link">Nuestra historia</a>
+  <a href="contacto.html" class="nav__mobile-link">Contacto</a>
+  <a href="https://wa.me/50682817565" class="btn btn--whatsapp" target="_blank" rel="noopener">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+<main>
+
+<!-- ECO TICKER -->
+<div class="eco-ticker" aria-hidden="true">
+  <div class="eco-ticker__inner" id="ticker">
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> 100% hecho a mano en Costa Rica</span>
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> Materiales reutilizados y reciclados</span>
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> Cada bolso es único e irrepetible</span>
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> Envíos al GAM</span>
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> Upcycling creativo y sostenible</span>
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> Alineados con los ODS 6, 12 y 13</span>
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> 100% hecho a mano en Costa Rica</span>
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> Materiales reutilizados y reciclados</span>
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> Cada bolso es único e irrepetible</span>
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> Envíos al GAM</span>
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> Upcycling creativo y sostenible</span>
+    <span class="eco-ticker__item"><span class="eco-ticker__dot"></span> Alineados con los ODS 6, 12 y 13</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <img
+    class="hero__bg-img"
+    src="assets/img/hero1.jpeg"
+    alt="Bolsos Rewoven hechos de materiales reutilizados"
+    loading="eager"
+  >
+  <div class="container">
+    <div class="hero__content">
+      <div class="hero__label">
+        <span>🌿</span>
+        Moda circular · Hecho a mano · Costa Rica
+      </div>
+      <h1 class="hero__title" id="hero-title">
+        Tu estilo también<br>puede cuidar<br><em>el planeta.</em>
+      </h1>
+      <p class="hero__subtitle">
+        Transformamos ropa en desuso en bolsos y accesorios únicos. Cada pieza cuenta una historia y reduce el impacto de la industria textil.
+      </p>
+      <div class="hero__actions">
+        <a href="catalogo.html" class="btn btn--primary btn--lg">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Ver catálogo
+        </a>
+        <a href="https://wa.me/50682817565?text=¡Hola!%20Me%20interesa%20conocer%20los%20productos%20Rewoven%20🌿" class="btn btn--secondary btn--lg" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          Escríbenos
+        </a>
+      </div>
+      <div class="hero__stats">
+        <div>
+          <div class="hero__stat-number">+100</div>
+          <div class="hero__stat-label">Piezas creadas</div>
+        </div>
+        <div>
+          <div class="hero__stat-number">0</div>
+          <div class="hero__stat-label">Kg de tela al relleno</div>
+        </div>
+        <div>
+          <div class="hero__stat-number">2</div>
+          <div class="hero__stat-label">Colecciones activas</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT SECTION -->
+<section class="problem-section" aria-labelledby="problem-title">
+  <div class="container">
+    <div style="max-width: 700px; margin-bottom: var(--space-12)">
+      <span class="section-label">El problema que resolvemos</span>
+      <h2 id="problem-title">La industria textil está contaminando el planeta</h2>
+      <p>La moda rápida genera cantidades devastadoras de residuos. En Rewoven creemos que cada prenda merece una segunda oportunidad — y que la moda puede ser parte de la solución.</p>
+    </div>
+
+    <div class="impact-grid">
+      <div class="impact-card">
+        <div class="impact-card__number">58%</div>
+        <div class="impact-card__label">de fibras textiles son derivadas del petróleo</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-card__number">387B</div>
+        <div class="impact-card__label">litros de agua consume la industria textil al año</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-card__number">2,700</div>
+        <div class="impact-card__label">litros de agua para producir una sola camiseta</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-card__number">20%</div>
+        <div class="impact-card__label">de la contaminación del agua global es por la moda</div>
+      </div>
+    </div>
+
+    <div class="values-grid" style="margin-top: var(--space-12)">
+      <div class="value-badge">
+        <div class="value-badge__icon">♻️</div>
+        <div class="value-badge__text">Upcycling creativo</div>
+      </div>
+      <div class="value-badge">
+        <div class="value-badge__icon">🤝</div>
+        <div class="value-badge__text">Hecho a mano con amor</div>
+      </div>
+      <div class="value-badge">
+        <div class="value-badge__icon">🌱</div>
+        <div class="value-badge__text">Reduce residuos</div>
+      </div>
+      <div class="value-badge">
+        <div class="value-badge__icon">🌍</div>
+        <div class="value-badge__text">Apoya un futuro más verde</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE PROPS -->
+<section class="section" aria-labelledby="value-title">
+  <div class="container">
+    <div class="section-heading section-heading--center">
+      <span class="section-label">Por qué Rewoven</span>
+      <h2 id="value-title">Moda con propósito real</h2>
+      <div class="divider divider--center"></div>
+      <p>No somos solo un emprendimiento de bolsos. Somos un compromiso con el planeta y con la moda que tiene consciencia.</p>
+    </div>
+
+    <div class="grid grid-3" style="gap: var(--space-8)">
+      <div class="value-prop">
+        <div class="value-prop__icon value-prop__icon--terracota">✨</div>
+        <div>
+          <h3 class="value-prop__title">Exclusividad Regenerativa</h3>
+          <p class="value-prop__desc">Cada bolso es único e irrepetible. Los materiales nunca se repiten igual, lo que hace de tu pieza un objeto de arte funcional con historia propia.</p>
+        </div>
+      </div>
+      <div class="value-prop">
+        <div class="value-prop__icon value-prop__icon--sage">🌍</div>
+        <div>
+          <h3 class="value-prop__title">Impacto Ambiental Tangible</h3>
+          <p class="value-prop__desc">Cada bolso que compras es kilos de tela que no terminan en un vertedero. Medimos nuestro impacto y lo compartimos contigo porque la transparencia también es sostenible.</p>
+        </div>
+      </div>
+      <div class="value-prop">
+        <div class="value-prop__icon value-prop__icon--denim">💚</div>
+        <div>
+          <h3 class="value-prop__title">Conciencia con Estilo</h3>
+          <p class="value-prop__desc">La moda sostenible ya no significa sacrificar el estilo. Nuestros diseños son modernos, versátiles y auténticos — perfectos para quien quiere lucir bien y hacer el bien.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY FEATURES -->
+<section class="section section--alt" aria-labelledby="security-title">
+  <div class="container">
+    <div class="section-heading section-heading--center">
+      <span class="section-label">Funcionalidad</span>
+      <h2 id="security-title">Bolsos que te protegen</h2>
+      <div class="divider divider--center"></div>
+      <p>Cada bolso Rewoven incluye características de seguridad integradas. Porque la moda circular también puede ser inteligente.</p>
+    </div>
+
+    <div class="security-grid">
+      <div class="security-card">
+        <img class="security-card__img" src="assets/img/Compartimiento_secreto.png" alt="Compartimento secreto" loading="lazy">
+        <h3 class="security-card__title">Compartimento Secreto</h3>
+        <p class="security-card__desc">Panel oculto en el forro. Invisible desde afuera, esencial por dentro para documentos o efectivo.</p>
+      </div>
+      <div class="security-card">
+        <img class="security-card__img" src="assets/img/Bolsillo_oculto_interno.png" alt="Bolsillo oculto interno" loading="lazy">
+        <h3 class="security-card__title">Bolsillo Oculto Interno</h3>
+        <p class="security-card__desc">Espacio extra con cremallera invisible. Ideal para guardar lo que más cuidas.</p>
+      </div>
+      <div class="security-card">
+        <img class="security-card__img" src="assets/img/Silbato_de_emergencia.png" alt="Silbato de emergencia" loading="lazy">
+        <h3 class="security-card__title">Silbato de Emergencia</h3>
+        <p class="security-card__desc">Integrado en la correa. 120dB de protección personal siempre disponibles.</p>
+      </div>
+      <div class="security-card">
+        <img class="security-card__img" src="assets/img/Detalles_reflectivos.png" alt="Detalles reflectivos" loading="lazy">
+        <h3 class="security-card__title">Detalles Reflectivos</h3>
+        <p class="security-card__desc">Costuras reflectivas visibles desde 150m en la oscuridad. Seguridad con estilo.</p>
+      </div>
+      <div class="security-card">
+        <img class="security-card__img" src="assets/img/Luz_LED_integrada.png" alt="Luz LED integrada" loading="lazy">
+        <h3 class="security-card__title">Luz LED Integrada</h3>
+        <p class="security-card__desc">LED recargable por USB-C. Nunca más busques a ciegas dentro de tu bolso.</p>
+      </div>
+      <div class="security-card">
+        <img class="security-card__img" src="assets/img/Anillo_para_llaves_o_defensa.png" alt="Anillo para llaves o defensa" loading="lazy">
+        <h3 class="security-card__title">Anillo de Defensa</h3>
+        <p class="security-card__desc">Anillo de metal recuperado integrado. Llavero funcional y elemento de protección personal.</p>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: var(--space-8)">
+      <div class="security-card" style="max-width: 400px; margin: 0 auto; background: rgba(201,123,74,0.08); border: 1px solid rgba(201,123,74,0.2);">
+        <img class="security-card__img" src="assets/img/Alarma_personal.png" alt="Alarma personal" loading="lazy">
+        <h3 class="security-card__title">Alarma Personal</h3>
+        <p class="security-card__desc">Opcional en modelos seleccionados. 130dB que dicen "aquí estoy". Discreta, potente, siempre lista.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIALS -->
+<section class="section" aria-labelledby="materials-title">
+  <div class="container">
+    <div class="section-heading section-heading--center">
+      <span class="section-label">Materiales</span>
+      <h2 id="materials-title">Lo que hay detrás de cada pieza</h2>
+      <div class="divider divider--center"></div>
+      <p>Todos los materiales son recuperados, reutilizados o reciclados. Nada termina en el vertedero si puede tener una segunda vida.</p>
+    </div>
+
+    <div class="materials-grid">
+      <div class="material-card">
+        <div class="material-card__icon">👖</div>
+        <div class="material-card__name">Mezclilla Reutilizada</div>
+        <div class="material-card__desc">Denim recuperado y transformado en nuevos accesorios únicos.</div>
+      </div>
+      <div class="material-card">
+        <div class="material-card__icon">👕</div>
+        <div class="material-card__name">Franela y Algodón</div>
+        <div class="material-card__desc">Telas reutilizadas de prendas en desuso, suaves y resistentes.</div>
+      </div>
+      <div class="material-card">
+        <div class="material-card__icon">🧥</div>
+        <div class="material-card__name">Tela de Hoodie</div>
+        <div class="material-card__desc">Material suave reciclado de sudaderas y prendas similares.</div>
+      </div>
+      <div class="material-card">
+        <div class="material-card__icon">🔘</div>
+        <div class="material-card__name">Botones y Cierres</div>
+        <div class="material-card__desc">Herrajes recuperados y reutilizados para reducir desperdicios.</div>
+      </div>
+      <div class="material-card">
+        <div class="material-card__icon">⛓️</div>
+        <div class="material-card__name">Cadenas Metálicas</div>
+        <div class="material-card__desc">Elementos metálicos recuperados para decoración y funcionalidad.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ODS -->
+<section class="section section--alt" aria-labelledby="ods-title">
+  <div class="container">
+    <div class="section-heading section-heading--center">
+      <span class="section-label">Objetivos de Desarrollo Sostenible</span>
+      <h2 id="ods-title">Nuestro compromiso con los ODS</h2>
+      <div class="divider divider--center"></div>
+      <p>Rewoven está alineado con tres Objetivos de Desarrollo Sostenible de la ONU. Cada compra es un paso hacia un planeta más sano.</p>
+    </div>
+
+    <div class="ods-grid">
+      <div class="ods-card ods-card--12">
+        <div class="ods-card__number">12</div>
+        <div class="ods-card__label">ODS 12</div>
+        <h3 class="ods-card__title">Producción y Consumo Responsables</h3>
+        <p class="ods-card__desc">Utilizamos exclusivamente materiales reutilizados y procesos artesanales de bajo impacto. Cada bolso es la alternativa a la moda rápida que el planeta necesita.</p>
+        <div class="ods-card__actions">
+          <span class="ods-card__action">✓ Cero ropa al vertedero</span>
+          <span class="ods-card__action">✓ Producción artesanal</span>
+          <span class="ods-card__action">✓ Bajo consumo energético</span>
+        </div>
+      </div>
+
+      <div class="ods-card ods-card--13">
+        <div class="ods-card__number">13</div>
+        <div class="ods-card__label">ODS 13</div>
+        <h3 class="ods-card__title">Acción por el Clima</h3>
+        <p class="ods-card__desc">Reducimos la huella de carbono al darle nueva vida a textiles existentes, evitando el proceso de producción de telas nuevas que genera enormes emisiones de CO₂.</p>
+        <div class="ods-card__actions">
+          <span class="ods-card__action">✓ Reducción de CO₂</span>
+          <span class="ods-card__action">✓ Sin producción textil nueva</span>
+          <span class="ods-card__action">✓ Cadena corta local</span>
+        </div>
+      </div>
+
+      <div class="ods-card ods-card--6">
+        <div class="ods-card__number">6</div>
+        <div class="ods-card__label">ODS 6</div>
+        <h3 class="ods-card__title">Agua Limpia y Saneamiento</h3>
+        <p class="ods-card__desc">La industria textil es responsable del 20% de la contaminación del agua global. Al reutilizar telas, evitamos los procesos de teñido y tratamiento que generan aguas residuales tóxicas.</p>
+        <div class="ods-card__actions">
+          <span class="ods-card__action">✓ Sin tintes tóxicos</span>
+          <span class="ods-card__action">✓ Ahorro de agua</span>
+          <span class="ods-card__action">✓ Sin aguas residuales</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="section featured-section" aria-labelledby="featured-title">
+  <div class="container">
+    <div class="section-heading section-heading--center">
+      <span class="section-label">Catálogo</span>
+      <h2 id="featured-title">Piezas que ya te esperan</h2>
+      <div class="divider divider--center"></div>
+      <p>Una muestra de nuestras dos colecciones. Cada pieza es única — cuando se vende, no se repite.</p>
+    </div>
+
+    <div class="grid grid-4" id="featured-grid" style="gap: var(--space-6)">
+      <!-- Loaded by JS -->
+    </div>
+
+    <div style="text-align: center; margin-top: var(--space-10)">
+      <a href="catalogo.html" class="btn btn--primary btn--lg">
+        Ver catálogo completo
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="section" style="padding-bottom: var(--space-20)">
+  <div class="container">
+    <div class="cta-banner">
+      <div class="cta-banner__content">
+        <h2>¿Lista para lucir diferente?</h2>
+        <p>Escríbenos por WhatsApp y te ayudamos a encontrar el bolso perfecto para ti. Atención personalizada, siempre.</p>
+      </div>
+      <div class="cta-banner__actions">
+        <a href="https://wa.me/50682817565?text=¡Hola%20Rewoven!%20Quiero%20conocer%20sus%20productos%20🌿" class="btn btn--ghost btn--lg" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          Escribir por WhatsApp
+        </a>
+        <a href="catalogo.html" class="btn btn--ghost btn--lg">Ver catálogo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo">Re<span>WOVEN</span></div>
+        <p class="footer__tagline">Transformamos ropa en desuso en bolsos y accesorios únicos, hechos a mano en Costa Rica. Tu estilo también puede cuidar el planeta.</p>
+        <div class="footer__socials">
+          <a href="https://instagram.com/rewoven.bags" class="footer__social-link" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://tiktok.com/@rewoven.bags" class="footer__social-link" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+          </a>
+          <a href="https://wa.me/50682817565" class="footer__social-link" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer__heading">Navegación</h3>
+        <ul class="footer__links">
+          <li><a href="index.html" class="footer__link">Inicio</a></li>
+          <li><a href="catalogo.html" class="footer__link">Catálogo</a></li>
+          <li><a href="historia.html" class="footer__link">Nuestra historia</a></li>
+          <li><a href="contacto.html" class="footer__link">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__heading">Colecciones</h3>
+        <ul class="footer__links">
+          <li><a href="catalogo.html#rewoven" class="footer__link">Rewoven</a></li>
+          <li><a href="catalogo.html#rethread" class="footer__link">Rethread</a></li>
+          <li><a href="catalogo.html#seguridad" class="footer__link">Accesorios Seguridad</a></li>
+          <li><a href="catalogo.html#extra" class="footer__link">Accesorios Extra</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__heading">Contacto</h3>
+        <div class="footer__contact-item">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          <a href="https://wa.me/50682817565" class="footer__link" target="_blank" rel="noopener">+506 8281-7565</a>
+        </div>
+        <div class="footer__contact-item">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <span>Gran Área Metropolitana, Costa Rica</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2025 Rewoven Bags. Todos los derechos reservados. Hecho con 💚 en Costa Rica.</p>
+      <div class="footer__ods">
+        <div class="footer__ods-badge" style="background:#C97B4A" title="ODS 12">12</div>
+        <div class="footer__ods-badge" style="background:#3B4A6B" title="ODS 13">13</div>
+        <div class="footer__ods-badge" style="background:#8A9A6C" title="ODS 6">6</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/50682817565?text=¡Hola%20Rewoven!%20Me%20interesa%20conocer%20sus%20productos%20🌿" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
+<script type="module">
+  import { initCart } from './js/carrito.js';
+  import './js/nav.js';
+
+  initCart();
+
+  // Load featured products
+  async function loadFeatured() {
+    const resp = await fetch('data/productos.json');
+    const data = await resp.json();
+
+    const destacados = [
+      ...data.bolsos.rewoven.filter(p => p.destacado),
+      ...data.bolsos.rethread.filter(p => p.destacado)
+    ].slice(0, 4);
+
+    const grid = document.getElementById('featured-grid');
+    if (!grid) return;
+
+    grid.innerHTML = destacados.map(p => `
+      <article class="product-card">
+        <div class="product-card__img-wrap">
+          <img class="product-card__img" src="${p.imagen_principal}" alt="${p.nombre}" loading="lazy">
+          <span class="product-card__badge">Destacado</span>
+        </div>
+        <div class="product-card__body">
+          <div class="product-card__collection">${p.coleccion}</div>
+          <h3 class="product-card__name">${p.nombre}</h3>
+          <p class="product-card__desc">${p.descripcion}</p>
+          <div class="product-card__price">₡${p.precio.toLocaleString('es-CR')} <span>IVA incl.</span></div>
+          <div class="product-card__actions">
+            <a href="catalogo.html" class="btn btn--sage">Ver en catálogo</a>
+            <a href="https://wa.me/50682817565?text=${encodeURIComponent(`¡Hola! Me interesa el ${p.nombre} 🌿`)}" class="btn btn--whatsapp" target="_blank" rel="noopener">
+              Consultar
+            </a>
+          </div>
+        </div>
+      </article>
+    `).join('');
+  }
+
+  loadFeatured();
+</script>
+</body>
+</html>

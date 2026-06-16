@@ -1,0 +1,82 @@
+:root {
+  /* Colors */
+  --color-sage: #A3B18A;
+  --color-sage-dark: #8A9A6C;
+  --color-beige: #F0EAD6;
+  --color-beige-dark: #E0D8C0;
+  --color-denim: #3B4A6B;
+  --color-denim-light: #4A5C82;
+  --color-terracota: #C97B4A;
+  --color-terracota-light: #D9946A;
+  --color-text: #2E2A22;
+  --color-text-light: #5A5346;
+  --color-white: #FFFFFF;
+  --color-black: #1A1611;
+
+  /* Backgrounds */
+  --bg-primary: var(--color-beige);
+  --bg-secondary: #F8F4EA;
+  --bg-dark: var(--color-denim);
+  --bg-accent: var(--color-sage);
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Poppins', 'Inter', system-ui, sans-serif;
+  --font-mono: 'Courier New', monospace;
+
+  /* Font sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Border radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(46, 42, 34, 0.1);
+  --shadow-md: 0 4px 12px rgba(46, 42, 34, 0.12);
+  --shadow-lg: 0 8px 24px rgba(46, 42, 34, 0.15);
+  --shadow-xl: 0 16px 48px rgba(46, 42, 34, 0.2);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* Z-index */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+  --z-float: 500;
+
+  /* Layout */
+  --max-width: 1200px;
+  --nav-height: 70px;
+}

@@ -1,0 +1,374 @@
+{
+  "bolsos": {
+    "rewoven": [
+      {
+        "id": "rw-tote-chic",
+        "nombre": "Tote Chic",
+        "coleccion": "Rewoven",
+        "precio": 18500,
+        "descripcion": "El bolso que lo lleva todo — con estilo y propósito. Amplio, resistente y hecho de denim recuperado.",
+        "descripcion_larga": "El Tote Chic es el compañero perfecto para tu día a día. Cosido a mano con denim recuperado de prendas en desuso, combina capacidad y diseño en un solo bolso.",
+        "caracteristicas": [
+          "Compartimento secreto en forro interior",
+          "Bolsillo oculto interno con cierre",
+          "Asa reforzada de denim doble capa",
+          "Forro interior de algodón reutilizado",
+          "Detalles reflectivos en costuras",
+          "Capacidad para laptop 13\""
+        ],
+        "materiales": ["Denim reutilizado", "Algodón reciclado", "Cierres metálicos recuperados"],
+        "colores": ["Índigo oscuro", "Gris desgastado", "Mezclilla natural"],
+        "imagenes": ["assets/img/rewoven1.png", "assets/img/rewoven2.png"],
+        "imagen_principal": "assets/img/rewoven1.png",
+        "categoria": "bolsos",
+        "subcategoria": "rewoven",
+        "destacado": true,
+        "accesorios_seguridad": ["Compartimento secreto", "Bolsillo oculto interno", "Detalles reflectivos"]
+      },
+      {
+        "id": "rw-urban-zipper",
+        "nombre": "Urban Zipper Bag",
+        "coleccion": "Rewoven",
+        "precio": 16800,
+        "descripcion": "Estilo urbano con conciencia ambiental. Cierre metálico recuperado y correa ajustable.",
+        "descripcion_larga": "La Urban Zipper Bag nació de la calle. Diseñada para quien se mueve rápido, lleva todo lo esencial con el estilo Y2K que marca tendencia.",
+        "caracteristicas": [
+          "Cierre principal metálico recuperado",
+          "Anillo para llaves o defensa integrado",
+          "Silbato de emergencia en correa",
+          "Correa intercambiable incluida",
+          "Bolsillo frontal con cierre",
+          "Forro antimanchas"
+        ],
+        "materiales": ["Denim reutilizado", "Metal recuperado", "Franela reciclada en forro"],
+        "colores": ["Azul índigo", "Negro carbón", "Terracota"],
+        "imagenes": ["assets/img/rewoven2.png", "assets/img/rewoven3.png"],
+        "imagen_principal": "assets/img/rewoven2.png",
+        "categoria": "bolsos",
+        "subcategoria": "rewoven",
+        "destacado": false,
+        "accesorios_seguridad": ["Anillo para llaves o defensa", "Silbato de emergencia"]
+      },
+      {
+        "id": "rw-flanela-crossbody",
+        "nombre": "Flanela Crossbody",
+        "coleccion": "Rewoven",
+        "precio": 14200,
+        "descripcion": "Suavidad y funcionalidad cruzadas. Franela reutilizada para un look casual y auténtico.",
+        "descripcion_larga": "La Flanela Crossbody celebra la textura única de la franela reutilizada. Liviana, cómoda y llena de carácter — cada unidad es irrepetible.",
+        "caracteristicas": [
+          "Correa crossbody ajustable",
+          "Luz LED integrada en interior",
+          "Compartimento secreto en base",
+          "Bolsillo trasero con velcro",
+          "Costuras reforzadas con hilo reciclado",
+          "Tela impermeabilizada artesanalmente"
+        ],
+        "materiales": ["Franela reutilizada", "Hoodie reciclado", "Velcro y broches recuperados"],
+        "colores": ["Cuadros retro", "Rojo granate", "Verde bosque"],
+        "imagenes": ["assets/img/rewoven3.png", "assets/img/rewoven4.png"],
+        "imagen_principal": "assets/img/rewoven3.png",
+        "categoria": "bolsos",
+        "subcategoria": "rewoven",
+        "destacado": false,
+        "accesorios_seguridad": ["Luz LED integrada", "Compartimento secreto"]
+      },
+      {
+        "id": "rw-shoulder-mini",
+        "nombre": "Shoulder Mini Bag",
+        "coleccion": "Rewoven",
+        "precio": 12500,
+        "descripcion": "Pequeño en tamaño, enorme en personalidad. El mini bolso que completa cualquier look.",
+        "descripcion_larga": "La Shoulder Mini Bag es la pieza que faltaba en tu colección. Compacta, elegante y completamente hecha a mano con retazos seleccionados.",
+        "caracteristicas": [
+          "Alarma personal integrada (opcional)",
+          "Bolsillo oculto interno",
+          "Cadena intercambiable incluida",
+          "Cierre magnético",
+          "Asa corta y correa larga",
+          "Interior con bolsillo porta-tarjetas"
+        ],
+        "materiales": ["Denim premium reutilizado", "Cadenas metálicas recuperadas", "Botones vintage"],
+        "colores": ["Denim clásico", "Beige natural", "Negro con parches"],
+        "imagenes": ["assets/img/rewoven4.png", "assets/img/rewoven1.png"],
+        "imagen_principal": "assets/img/rewoven4.png",
+        "categoria": "bolsos",
+        "subcategoria": "rewoven",
+        "destacado": true,
+        "accesorios_seguridad": ["Alarma personal (opcional)", "Bolsillo oculto interno"]
+      }
+    ],
+    "rethread": [
+      {
+        "id": "rt-eco-tote",
+        "nombre": "Eco Tote Rethread",
+        "coleccion": "Rethread",
+        "precio": 15900,
+        "descripcion": "La esencia del upcycling en su forma más pura. Capas de tela transformadas en arte funcional.",
+        "descripcion_larga": "La colección Rethread lleva el upcycling al máximo: cada bolso es un patchwork de historias, combinando telas de diferentes prendas en una sola pieza única.",
+        "caracteristicas": [
+          "Patchwork de múltiples telas",
+          "Compartimento secreto doble",
+          "Asa de cuerda reciclada",
+          "Forro interno con bolsillos",
+          "Detalles bordados a mano",
+          "Etiqueta con código QR de origen textil"
+        ],
+        "materiales": ["Mix de denim, franela y hoodie", "Cuerda natural reciclada", "Botones vintage"],
+        "colores": ["Multicolor tierra", "Azules mixtos", "Neutros naturales"],
+        "imagenes": ["assets/img/rethread1.png", "assets/img/rethread2.png"],
+        "imagen_principal": "assets/img/rethread1.png",
+        "categoria": "bolsos",
+        "subcategoria": "rethread",
+        "destacado": true,
+        "accesorios_seguridad": ["Compartimento secreto"]
+      },
+      {
+        "id": "rt-patchwork-crossbody",
+        "nombre": "Patchwork Crossbody",
+        "coleccion": "Rethread",
+        "precio": 13700,
+        "descripcion": "Cada parche tiene una historia. Crossbody artesanal con carácter único e irrepetible.",
+        "descripcion_larga": "El Patchwork Crossbody es el bolso que más se parece a su creadora: lleno de capas, colores y personalidad. Hecho con retazos cuidadosamente seleccionados.",
+        "caracteristicas": [
+          "Diseño patchwork único",
+          "Bolsillo oculto en parche frontal",
+          "Correa ajustable trenzada",
+          "Anillo de metal recuperado",
+          "Cierre YKK reutilizado",
+          "Peso ultra liviano"
+        ],
+        "materiales": ["Retazos de denim y franela", "Hilos de colores reciclados", "Aros metálicos recuperados"],
+        "colores": ["Mix vintage", "Tonos tierra", "Azul y terracota"],
+        "imagenes": ["assets/img/rethread2.png", "assets/img/rethread3.png"],
+        "imagen_principal": "assets/img/rethread2.png",
+        "categoria": "bolsos",
+        "subcategoria": "rethread",
+        "destacado": false,
+        "accesorios_seguridad": ["Bolsillo oculto interno"]
+      },
+      {
+        "id": "rt-bucket-upcycle",
+        "nombre": "Bucket Upcycle",
+        "coleccion": "Rethread",
+        "precio": 17200,
+        "descripcion": "La forma del bucket bag con alma circular. Amplio, sofisticado y conscientemente hecho.",
+        "descripcion_larga": "El Bucket Upcycle reinterpreta el clásico bucket bag desde la moda circular. Base estructurada con laterales de patchwork y cierre de cordón artesanal.",
+        "caracteristicas": [
+          "Base estructurada de denim rígido",
+          "Cierre de cordón trenzado",
+          "Bolsillo interior con cremallera",
+          "Luz LED en interior",
+          "Asa corta + correa larga",
+          "Parches intercambiables opcionales"
+        ],
+        "materiales": ["Denim grueso reutilizado", "Cordón de algodón reciclado", "Parches de franela"],
+        "colores": ["Índigo profundo", "Natural parchado", "Gris urbano"],
+        "imagenes": ["assets/img/rethread3.png", "assets/img/rethread4.png"],
+        "imagen_principal": "assets/img/rethread3.png",
+        "categoria": "bolsos",
+        "subcategoria": "rethread",
+        "destacado": false,
+        "accesorios_seguridad": ["Luz LED integrada", "Bolsillo interior con cierre"]
+      },
+      {
+        "id": "rt-mini-rethread",
+        "nombre": "Mini Rethread Bag",
+        "coleccion": "Rethread",
+        "precio": 11900,
+        "descripcion": "Lo esencial en su mínima expresión. Mini bag de patchwork para salidas express.",
+        "descripcion_larga": "La Mini Rethread es la prueba de que menos es más. Cabe el teléfono, las llaves y el lápiz labial — y se ve increíble haciéndolo.",
+        "caracteristicas": [
+          "Tamaño compacto crossbody",
+          "Patchwork artesanal único",
+          "Silbato de emergencia en correa",
+          "Cierre magnético frontal",
+          "Correa ajustable metálica",
+          "100% hecho a mano"
+        ],
+        "materiales": ["Retazos premium de tela", "Metal recuperado", "Botones vintage"],
+        "colores": ["Mix colorido", "Tonos pastel", "Negro y denim"],
+        "imagenes": ["assets/img/rethread4.png", "assets/img/rethread1.png"],
+        "imagen_principal": "assets/img/rethread4.png",
+        "categoria": "bolsos",
+        "subcategoria": "rethread",
+        "destacado": true,
+        "accesorios_seguridad": ["Silbato de emergencia"]
+      }
+    ]
+  },
+  "accesorios": {
+    "seguridad": [
+      {
+        "id": "seg-compartimento-secreto",
+        "nombre": "Compartimento Secreto",
+        "precio": 2500,
+        "descripcion": "Panel oculto cosido en el forro del bolso. Invisible desde afuera, indispensable por dentro.",
+        "caracteristicas": ["Apertura por velcro reforzado", "Espacio para documentos o efectivo", "Sin costura visible exterior", "Compatible con todos los bolsos Rewoven"],
+        "materiales": ["Tela de algodón reciclado", "Velcro doble cara recuperado"],
+        "imagenes": ["assets/img/Compartimiento_secreto.png"],
+        "imagen_principal": "assets/img/Compartimiento_secreto.png",
+        "categoria": "accesorios",
+        "subcategoria": "seguridad"
+      },
+      {
+        "id": "seg-bolsillo-oculto",
+        "nombre": "Bolsillo Oculto Interno",
+        "precio": 2000,
+        "descripcion": "Espacio extra que nadie sospecha. Ideal para guardar lo que más cuidas.",
+        "caracteristicas": ["Integrado en el forro interior", "Cierre invisible con cremallera oculta", "Capacidad para smartphone o cartera", "Forro antimanchas"],
+        "materiales": ["Franela reciclada", "Cremallera metálica recuperada"],
+        "imagenes": ["assets/img/Bolsillo_oculto_interno.png"],
+        "imagen_principal": "assets/img/Bolsillo_oculto_interno.png",
+        "categoria": "accesorios",
+        "subcategoria": "seguridad"
+      },
+      {
+        "id": "seg-silbato",
+        "nombre": "Silbato de Emergencia",
+        "precio": 1500,
+        "descripcion": "Pequeño, pero poderoso. Integrado en la correa para que nunca salgas sin protección.",
+        "caracteristicas": ["Tono de alerta 120dB", "Material metal recuperado", "Clip de seguridad incluido", "Peso de 8 gramos"],
+        "materiales": ["Metal recuperado", "Cordón de tela reutilizada"],
+        "imagenes": ["assets/img/Silbato_de_emergencia.png"],
+        "imagen_principal": "assets/img/Silbato_de_emergencia.png",
+        "categoria": "accesorios",
+        "subcategoria": "seguridad"
+      },
+      {
+        "id": "seg-reflectivos",
+        "nombre": "Detalles Reflectivos",
+        "precio": 1800,
+        "descripcion": "Costuras que brillan en la oscuridad. Visibilidad y estilo en uno.",
+        "caracteristicas": ["Visibles desde 150 metros en oscuridad", "Cosidos en puntos estratégicos", "Resistentes a la lluvia", "Estética urbana integrada"],
+        "materiales": ["Hilo reflectivo técnico", "Parches reciclados con tratamiento reflectivo"],
+        "imagenes": ["assets/img/Detalles_reflectivos.png"],
+        "imagen_principal": "assets/img/Detalles_reflectivos.png",
+        "categoria": "accesorios",
+        "subcategoria": "seguridad"
+      },
+      {
+        "id": "seg-luz-led",
+        "nombre": "Luz LED Integrada",
+        "precio": 3200,
+        "descripcion": "Nunca más busques a ciegas dentro de tu bolso. LED recargable por USB.",
+        "caracteristicas": ["LED de 50 lúmenes", "Batería recargable USB-C", "Activa por movimiento o botón", "Autonomía 8 horas"],
+        "materiales": ["LED reciclado de electrónica recuperada", "Cable USB-C reutilizado"],
+        "imagenes": ["assets/img/Luz_LED_integrada.png"],
+        "imagen_principal": "assets/img/Luz_LED_integrada.png",
+        "categoria": "accesorios",
+        "subcategoria": "seguridad"
+      },
+      {
+        "id": "seg-anillo-llaves",
+        "nombre": "Anillo para Llaves o Defensa",
+        "precio": 2800,
+        "descripcion": "Más que un llavero — un accesorio de protección que va en tu dedo.",
+        "caracteristicas": ["Anillo de metal recuperado", "Resistente y ergonómico", "Llavero integrado con mosquetón", "Doble función: llavero y defensa personal"],
+        "materiales": ["Metal recuperado pulido", "Aro de acero inoxidable reutilizado"],
+        "imagenes": ["assets/img/Anillo_para_llaves_o_defensa.png"],
+        "imagen_principal": "assets/img/Anillo_para_llaves_o_defensa.png",
+        "categoria": "accesorios",
+        "subcategoria": "seguridad"
+      },
+      {
+        "id": "seg-alarma-personal",
+        "nombre": "Alarma Personal",
+        "precio": 4500,
+        "descripcion": "130dB que dicen 'aquí estoy'. Discreta, potente y siempre lista.",
+        "caracteristicas": ["Alarma de 130dB", "Activación por cordón", "Batería de larga duración", "Clip para bolso o ropa"],
+        "materiales": ["Carcasa de plástico recuperado", "Cordón de tela reutilizada"],
+        "imagenes": ["assets/img/Alarma_personal.png"],
+        "imagen_principal": "assets/img/Alarma_personal.png",
+        "categoria": "accesorios",
+        "subcategoria": "seguridad"
+      }
+    ],
+    "extra": [
+      {
+        "id": "ex-charms",
+        "nombre": "Charms para Bolsos",
+        "precio": 3500,
+        "descripcion": "Dale personalidad a tu bolso. Cada charm es único, hecho con retazos y metal recuperado.",
+        "caracteristicas": ["Hechos con retazos de tela", "Cadenas y aros reutilizados", "Dijes metálicos y botones", "Livianos y resistentes", "Ideales para personalizar"],
+        "materiales": ["Retazos de tela", "Cadenas recuperadas", "Dijes metálicos reutilizados"],
+        "imagenes": ["assets/img/charms_para_bolsos.png"],
+        "imagen_principal": "assets/img/charms_para_bolsos.png",
+        "categoria": "accesorios",
+        "subcategoria": "extra"
+      },
+      {
+        "id": "ex-pulseras",
+        "nombre": "Pulseras de Tela Reutilizada",
+        "precio": 2800,
+        "descripcion": "Estilo único en cada hebra. Tela reciclada trenzada con dijes y cadenas metálicas.",
+        "caracteristicas": ["Tela reciclada trenzada", "Dijes y cadenas metálicas", "Ajustables y cómodas", "Variedad de estilos", "Combinables con tus bolsos"],
+        "materiales": ["Franela reciclada trenzada", "Cadenas metálicas recuperadas", "Dijes vintage"],
+        "imagenes": ["assets/img/Pulseras_de_tela_reutilizada.png"],
+        "imagen_principal": "assets/img/Pulseras_de_tela_reutilizada.png",
+        "categoria": "accesorios",
+        "subcategoria": "extra"
+      },
+      {
+        "id": "ex-llavero",
+        "nombre": "Llavero Multifuncional",
+        "precio": 4200,
+        "descripcion": "Más que un llavero, tu aliado diario. Compartimento mini + silbato de emergencia.",
+        "caracteristicas": ["Compartimento mini", "Silbato de emergencia integrado", "Mosquetón resistente", "Tela reutilizada", "Perfecto para llaves o audífonos"],
+        "materiales": ["Tela reutilizada", "Metal recuperado", "Mosquetón de acero inoxidable"],
+        "imagenes": ["assets/img/Llavero_multifuncional.png"],
+        "imagen_principal": "assets/img/Llavero_multifuncional.png",
+        "categoria": "accesorios",
+        "subcategoria": "extra"
+      },
+      {
+        "id": "ex-correas",
+        "nombre": "Correas Intercambiables",
+        "precio": 5500,
+        "descripcion": "Cambia el estilo de tu bolso en segundos. Telas recicladas con broches y hebillas metálicas.",
+        "caracteristicas": ["Telas recicladas", "Broches y hebillas metálicas", "Ajustables y cómodas", "Estilo urbano y Y2K", "Combinan con cualquier bolso"],
+        "materiales": ["Denim reutilizado", "Franela reciclada", "Hebillas metálicas recuperadas"],
+        "imagenes": ["assets/img/Correas_intercambiables.png"],
+        "imagen_principal": "assets/img/Correas_intercambiables.png",
+        "categoria": "accesorios",
+        "subcategoria": "extra"
+      },
+      {
+        "id": "ex-scrunchies",
+        "nombre": "Scrunchies Premium",
+        "precio": 2000,
+        "descripcion": "Pequeños detalles, gran impacto. Suaves, resistentes y en variedad de colores.",
+        "caracteristicas": ["Hechos con retazos de tela", "Suaves y resistentes", "Variedad de colores", "Ideales para el cabello o el bolso"],
+        "materiales": ["Retazos de franela y hoodie", "Elástico reciclado"],
+        "imagenes": ["assets/img/Scrunchies_Premium.png"],
+        "imagen_principal": "assets/img/Scrunchies_Premium.png",
+        "categoria": "accesorios",
+        "subcategoria": "extra"
+      },
+      {
+        "id": "ex-mini-pouch",
+        "nombre": "Mini Pouch / Monederos",
+        "precio": 6500,
+        "descripcion": "Pequeños por fuera, grandes por dentro. Perfectos para monedas, maquillaje o llaves.",
+        "caracteristicas": ["Perfectos para monedas, maquillaje, llaves o audífonos", "Cierres metálicos", "Tela reutilizada", "Compactos y prácticos", "Se pueden enganchar al bolso"],
+        "materiales": ["Denim reutilizado", "Cierres metálicos recuperados", "Forro de algodón reciclado"],
+        "imagenes": ["assets/img/Mini_pouch_o_monederos.png"],
+        "imagen_principal": "assets/img/Mini_pouch_o_monederos.png",
+        "categoria": "accesorios",
+        "subcategoria": "extra"
+      },
+      {
+        "id": "ex-collares",
+        "nombre": "Collares de Tela + Metal",
+        "precio": 7500,
+        "descripcion": "Moda sostenible que te hace brillar. Tela reciclada trenzada con cadenas y dijes metálicos.",
+        "caracteristicas": ["Tela reciclada trenzada", "Cadenas y dijes metálicos", "Estilo Y2K, coquette, urbano o elegante", "Ajustables", "Hechos a mano"],
+        "materiales": ["Franela reciclada trenzada", "Cadenas de metal recuperado", "Dijes vintage"],
+        "imagenes": ["assets/img/Collares_de_tela_y_metal.png"],
+        "imagen_principal": "assets/img/Collares_de_tela_y_metal.png",
+        "categoria": "accesorios",
+        "subcategoria": "extra"
+      }
+    ]
+  }
+}

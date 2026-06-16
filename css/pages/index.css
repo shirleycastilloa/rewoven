@@ -1,0 +1,175 @@
+/* Index page specific styles */
+
+/* Highlight text block */
+.problem-section {
+  background: var(--color-denim);
+  color: var(--color-beige);
+  padding: var(--space-20) 0;
+}
+
+.problem-section .section-label {
+  color: var(--color-terracota);
+}
+
+.problem-section h2 {
+  color: var(--color-beige);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: var(--space-5);
+}
+
+.problem-section p {
+  color: rgba(240, 234, 214, 0.8);
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  margin-bottom: var(--space-8);
+}
+
+/* Values grid */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+  margin-top: var(--space-10);
+}
+
+.value-badge {
+  background: rgba(240, 234, 214, 0.08);
+  border: 1px solid rgba(240, 234, 214, 0.15);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  text-align: center;
+}
+
+.value-badge__icon {
+  font-size: 2rem;
+  margin-bottom: var(--space-3);
+}
+
+.value-badge__text {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: rgba(240, 234, 214, 0.9);
+}
+
+/* Featured products section */
+.featured-section {
+  background: var(--bg-secondary);
+}
+
+/* CTA Banner */
+.cta-banner {
+  background: linear-gradient(135deg, var(--color-terracota) 0%, var(--color-terracota-light) 100%);
+  border-radius: var(--radius-xl);
+  padding: var(--space-12) var(--space-10);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  overflow: hidden;
+  position: relative;
+}
+
+.cta-banner::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 250px;
+  height: 250px;
+  border-radius: var(--radius-full);
+  background: rgba(255,255,255,0.07);
+}
+
+.cta-banner::after {
+  content: '';
+  position: absolute;
+  bottom: -80px;
+  left: 30%;
+  width: 200px;
+  height: 200px;
+  border-radius: var(--radius-full);
+  background: rgba(255,255,255,0.05);
+}
+
+.cta-banner__content {
+  position: relative;
+  z-index: 1;
+}
+
+.cta-banner h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 800;
+  color: white;
+  margin-bottom: var(--space-3);
+}
+
+.cta-banner p {
+  font-size: var(--text-base);
+  color: rgba(255,255,255,0.85);
+  line-height: 1.6;
+}
+
+.cta-banner__actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+/* Eco facts ticker */
+.eco-ticker {
+  background: var(--color-sage);
+  padding: var(--space-3) 0;
+  overflow: hidden;
+}
+
+.eco-ticker__inner {
+  display: flex;
+  gap: var(--space-12);
+  animation: ticker 20s linear infinite;
+  white-space: nowrap;
+}
+
+.eco-ticker__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-white);
+  flex-shrink: 0;
+}
+
+.eco-ticker__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: rgba(255,255,255,0.6);
+}
+
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .values-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .cta-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--space-10) var(--space-6);
+  }
+  .cta-banner__actions { flex-direction: column; width: 100%; }
+  .cta-banner__actions .btn { justify-content: center; }
+  .values-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .values-grid { grid-template-columns: 1fr; }
+}

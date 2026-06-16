@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: rewoven-bags
+    env: static
+    buildCommand: echo "no build needed"
+    staticPublishPath: .
+    headers:
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /css/*
+        name: Cache-Control
+        value: public, max-age=86400
+      - path: /js/*
+        name: Cache-Control
+        value: public, max-age=86400
+      - path: /data/*
+        name: Cache-Control
+        value: public, max-age=3600
+    routes:
+      - type: rewrite
+        source: /catalogo
+        destination: /catalogo.html
+      - type: rewrite
+        source: /historia
+        destination: /historia.html
+      - type: rewrite
+        source: /contacto
+        destination: /contacto.html

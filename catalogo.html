@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo — Rewoven Bags</title>
+  <meta name="description" content="Explora el catálogo de bolsos y accesorios Rewoven. Dos colecciones: Rewoven y Rethread. Accesorios de seguridad y accesorios extra hechos con materiales reutilizados.">
+  <meta property="og:title" content="Catálogo Rewoven Bags">
+  <meta property="og:description" content="Bolsos únicos y accesorios hechos de ropa reutilizada. Colecciones Rewoven y Rethread.">
+  <meta property="og:image" content="assets/img/all_rewoven_products.jpeg">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/catalogo.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" role="navigation" aria-label="Navegación principal">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-text">Re<span>WOVEN</span></span>
+    </a>
+    <ul class="nav__links" role="list">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li><a href="catalogo.html" class="nav__link">Catálogo</a></li>
+      <li><a href="historia.html" class="nav__link">Nuestra historia</a></li>
+      <li><a href="contacto.html" class="nav__link">Contacto</a></li>
+    </ul>
+    <div class="nav__cta">
+      <button class="nav__cart-btn" data-open-cart aria-label="Abrir carrito">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="nav__cart-count hidden">0</span>
+      </button>
+      <a href="https://wa.me/50682817565" class="btn btn--whatsapp btn--sm" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+    <button class="nav__hamburger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="nav__mobile">
+  <a href="index.html" class="nav__mobile-link">Inicio</a>
+  <a href="catalogo.html" class="nav__mobile-link active">Catálogo</a>
+  <a href="historia.html" class="nav__mobile-link">Nuestra historia</a>
+  <a href="contacto.html" class="nav__mobile-link">Contacto</a>
+  <a href="https://wa.me/50682817565" class="btn btn--whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" aria-hidden="true"></div>
+<aside class="cart-drawer" role="dialog" aria-label="Carrito de compras" aria-modal="true">
+  <div class="cart-drawer__header">
+    <h2 class="cart-drawer__title">Tu carrito</h2>
+    <button class="cart-drawer__close" aria-label="Cerrar carrito">✕</button>
+  </div>
+  <div class="cart-drawer__body"></div>
+  <div class="cart-drawer__footer" style="display:none">
+    <div class="cart-total">
+      <span class="cart-total__label">Total estimado</span>
+      <span class="cart-total__amount">₡0</span>
+    </div>
+    <p class="cart-note">Los precios son estimados. El pago se coordina por WhatsApp.</p>
+    <a href="#" class="btn btn--whatsapp cart-wa-btn" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      Enviar pedido por WhatsApp
+    </a>
+  </div>
+</aside>
+
+<main>
+
+<!-- CATALOG HERO -->
+<section class="catalog-hero">
+  <div class="container">
+    <span class="section-label">Catálogo Rewoven</span>
+    <h1>Moda que tiene propósito</h1>
+    <p>Cada pieza es única, hecha a mano y con materiales reutilizados. Encuentra tu estilo sostenible.</p>
+  </div>
+</section>
+
+<!-- CATALOG SECTION -->
+<section class="catalog-section">
+  <div class="container">
+
+    <!-- Filter Bar -->
+    <div class="catalog-toolbar">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="todo">Todo</button>
+        <button class="filter-btn" data-filter="bolsos">Bolsos</button>
+        <button class="filter-btn" data-filter="accesorios">Accesorios</button>
+      </div>
+      <p class="catalog-count">Mostrando <strong>0</strong> productos</p>
+    </div>
+
+    <!-- BOLSOS -->
+    <div id="seccion-bolsos" class="category-section" data-cat="bolsos">
+      <div class="category-header">
+        <div>
+          <span class="section-label">Categoría</span>
+          <h2>Bolsos</h2>
+          <p style="font-size: var(--text-sm); color: var(--color-text-light); margin-top: var(--space-2)">Dos colecciones con diseños únicos e irrepetibles, hechos a mano con denim, franela y hoodie reutilizados.</p>
+        </div>
+        <img
+          class="category-header-img"
+          src="assets/img/all_rewoven_products.jpeg"
+          alt="Colección de bolsos Rewoven"
+          loading="lazy"
+          style="display: none"
+        >
+      </div>
+
+      <div class="subcategory-tabs" role="tablist" aria-label="Colecciones de bolsos">
+        <!-- tabs rendered by JS -->
+      </div>
+      <div class="subcategory-content" role="tabpanel">
+        <!-- grid rendered by JS -->
+      </div>
+    </div>
+
+    <!-- ACCESORIOS -->
+    <div id="seccion-accesorios" class="category-section" data-cat="accesorios">
+      <div class="category-header">
+        <div>
+          <span class="section-label">Categoría</span>
+          <h2>Accesorios</h2>
+          <p style="font-size: var(--text-sm); color: var(--color-text-light); margin-top: var(--space-2)">Línea Zero Waste: accesorios pequeños hechos con retazos para no desperdiciar ni un centímetro de tela.</p>
+        </div>
+        <img
+          class="category-header-img"
+          src="assets/img/all_extra_accessories.png"
+          alt="Accesorios Rewoven"
+          loading="lazy"
+          style="display: none"
+        >
+      </div>
+
+      <div class="subcategory-tabs" role="tablist" aria-label="Tipos de accesorios">
+        <!-- tabs rendered by JS -->
+      </div>
+      <div class="subcategory-content" role="tabpanel">
+        <!-- grid rendered by JS -->
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ZERO WASTE BANNER -->
+<section class="section section--alt">
+  <div class="container">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-10); align-items: center">
+      <div>
+        <span class="section-label">Línea Zero Waste</span>
+        <h2 style="font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 700; margin-bottom: var(--space-5)">Combina, personaliza y crea tu estilo</h2>
+        <p style="font-size: var(--text-base); color: var(--color-text-light); line-height: 1.7; margin-bottom: var(--space-5)">Mezcla, combina y transforma. Cada accesorio está diseñado para que lo hagas tuyo. Los retazos que sobran de los bolsos renacen como charms, pulseras, llaveros y más.</p>
+        <ul style="display: flex; flex-direction: column; gap: var(--space-3)">
+          <li style="display: flex; align-items: center; gap: var(--space-3); font-size: var(--text-sm)">
+            <span style="color: var(--color-sage-dark); font-weight: 700">✓</span> Personaliza tu bolso
+          </li>
+          <li style="display: flex; align-items: center; gap: var(--space-3); font-size: var(--text-sm)">
+            <span style="color: var(--color-sage-dark); font-weight: 700">✓</span> Combina accesorios
+          </li>
+          <li style="display: flex; align-items: center; gap: var(--space-3); font-size: var(--text-sm)">
+            <span style="color: var(--color-sage-dark); font-weight: 700">✓</span> Crea looks únicos
+          </li>
+          <li style="display: flex; align-items: center; gap: var(--space-3); font-size: var(--text-sm)">
+            <span style="color: var(--color-sage-dark); font-weight: 700">✓</span> Hecho con propósito
+          </li>
+        </ul>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4)">
+        <img src="assets/img/all_extra_accessories.png" alt="Accesorios extra Rewoven" loading="lazy" style="border-radius: var(--radius-lg); width: 100%; aspect-ratio: 1; object-fit: cover">
+        <img src="assets/img/all_security_accessories.jpeg" alt="Accesorios de seguridad" loading="lazy" style="border-radius: var(--radius-lg); width: 100%; aspect-ratio: 1; object-fit: cover">
+        <img src="assets/img/all_rewoven_products.jpeg" alt="Colección Rewoven" loading="lazy" style="border-radius: var(--radius-lg); width: 100%; aspect-ratio: 1; object-fit: cover">
+        <img src="assets/img/all_rethreat_products.jpeg" alt="Colección Rethread" loading="lazy" style="border-radius: var(--radius-lg); width: 100%; aspect-ratio: 1; object-fit: cover">
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo">Re<span>WOVEN</span></div>
+        <p class="footer__tagline">Transformamos ropa en desuso en bolsos y accesorios únicos, hechos a mano en Costa Rica.</p>
+        <div class="footer__socials">
+          <a href="https://instagram.com/rewoven.bags" class="footer__social-link" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://tiktok.com/@rewoven.bags" class="footer__social-link" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+          </a>
+          <a href="https://wa.me/50682817565" class="footer__social-link" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer__heading">Navegación</h3>
+        <ul class="footer__links">
+          <li><a href="index.html" class="footer__link">Inicio</a></li>
+          <li><a href="catalogo.html" class="footer__link">Catálogo</a></li>
+          <li><a href="historia.html" class="footer__link">Nuestra historia</a></li>
+          <li><a href="contacto.html" class="footer__link">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__heading">Colecciones</h3>
+        <ul class="footer__links">
+          <li><a href="#seccion-bolsos" class="footer__link">Bolsos Rewoven</a></li>
+          <li><a href="#seccion-bolsos" class="footer__link">Bolsos Rethread</a></li>
+          <li><a href="#seccion-accesorios" class="footer__link">Accesorios Seguridad</a></li>
+          <li><a href="#seccion-accesorios" class="footer__link">Accesorios Extra</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__heading">Contacto</h3>
+        <div class="footer__contact-item">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          <a href="https://wa.me/50682817565" class="footer__link" target="_blank" rel="noopener">+506 8281-7565</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">© 2025 Rewoven Bags. Todos los derechos reservados.</p>
+      <div class="footer__ods">
+        <div class="footer__ods-badge" style="background:#C97B4A">12</div>
+        <div class="footer__ods-badge" style="background:#3B4A6B">13</div>
+        <div class="footer__ods-badge" style="background:#8A9A6C">6</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/50682817565" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
+<script type="module">
+  import { initCart } from './js/carrito.js';
+  import { initCatalog } from './js/catalogo.js';
+  import './js/nav.js';
+
+  initCart();
+  initCatalog();
+</script>
+</body>
+</html>
